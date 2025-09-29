@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC - Tech Innovation Community</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://i.ibb.co/cKwTV9DG/tic-logo.png" alt="TIC Logo" class="nav-logo-img">
+                <h2>TIC</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#members" class="nav-link">Members</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">TIC – Tech Innovation Community</h1>
+                <p class="hero-description">
+                    A dynamic community of developers, designers, and engineers dedicated to fostering 
+                    innovation, collaboration, and technological excellence in Tanzania.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Join Us</a>
+                    <a href="#members" class="btn btn-secondary">View Members</a>
+    </section>
+
+    <!-- Mission, Vision, Values -->
+    <section class="mvv-section">
+        <div class="container">
+            <div class="mvv-grid">
+                <div class="mvv-card">
+                    <h3>Our Mission</h3>
+                    <p>To empower tech enthusiasts with knowledge, skills, and opportunities to drive innovation and solve real-world problems through technology.</p>
+                </div>
+                <div class="mvv-card">
+                    <h3>Our Vision</h3>
+                    <p>To be the leading tech community in Tanzania, fostering the next generation of technology leaders and innovators.</p>
+                </div>
+                <div class="mvv-card">
+                    <h3>Our Values</h3>
+                    <p>Collaboration, Innovation, Excellence, Integrity, and Continuous Learning form the foundation of everything we do.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About TIC Community</h2>
+                <p>Building the future of technology in Tanzania</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        TIC (Tech Innovation Community) is a vibrant community of passionate technologists, 
+                        including software developers, cybersecurity experts, network specialists, designers, 
+                        and engineers. We are committed to advancing technological innovation and creating 
+                        opportunities for professional growth.
+                    </p>
+                    <p>
+                        Our community provides a platform for knowledge sharing, collaborative projects, 
+                        skill development, and networking among like-minded individuals who are passionate 
+                        about technology and its potential to transform our society.
+                    </p>
+                </div>
+                <div class="leadership">
+                    <h3>Leadership</h3>
+                    <div class="leader-card">
+                        <h4>MOHAMMED ALLY</h4>
+                        <p class="leader-title">Head of Department</p>
+                        <p class="leader-skills">
+                            Software Web & App Development • Ethical Hacking • Blender Animation • Unity Game Development
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Members Section -->
+    <section id="members" class="members-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Members</h2>
+                <p>Meet our talented community of tech professionals</p>
+            </div>
+            <div class="members-grid" id="members-grid">
+                <!-- Members will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <p>Showcasing our community's innovative work</p>
+            </div>
+            <div class="projects-tabs">
+                <button class="tab-button active" onclick="showProjects('ongoing')">Ongoing Projects</button>
+                <button class="tab-button" onclick="showProjects('completed')">Completed Projects</button>
+            </div>
+            <div class="projects-content">
+                <div id="ongoing-projects" class="projects-grid active">
+                    <div class="project-card">
+                        <h3>Community Learning Platform</h3>
+                        <p>A web-based platform for sharing knowledge and resources among community members.</p>
+                        <span class="status ongoing">In Progress</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>TIC Mobile App</h3>
+                        <p>Mobile application to connect members and facilitate communication within the community.</p>
+                        <span class="status ongoing">Planning Phase</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>Cybersecurity Workshop Series</h3>
+                        <p>Comprehensive workshop series on ethical hacking and cybersecurity best practices.</p>
+                        <span class="status ongoing">Active</span>
+                    </div>
+                </div>
+                <div id="completed-projects" class="projects-grid">
+                    <div class="project-card">
+                        <h3>TIC Website</h3>
+                        <p>Official community website showcasing members, projects, and community information.</p>
+                        <span class="status completed">Completed</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>Tech Meetup Series</h3>
+                        <p>Monthly tech meetups bringing together professionals from various technology domains.</p>
+                        <span class="status completed">Ongoing Events</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with TIC Community</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Phone/WhatsApp</h3>
+                        <p>+255 625 324 454</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>info@255kadilitech.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Profile Modal -->
+    <div id="member-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeMemberProfile()">&times;</span>
+            <div id="modal-member-content">
+                <!-- Member details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TIC Community. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
